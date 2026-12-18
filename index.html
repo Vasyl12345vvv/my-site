@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ФК «Карпати» Львів</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header__container">
+      <a class="logo" href="#">
+        <img src="img/logo.png" alt="Логотип ФК Карпати">
+      </a>
+
+      <input class="nav-toggle" type="checkbox" id="nav-toggle">
+
+      <label class="burger" for="nav-toggle" aria-label="Відкрити меню">
+        <span></span>
+      </label>
+
+      <nav class="nav">
+        <ul class="menu">
+          <li><a href="#news">Новини</a></li>
+          <li><a href="#team">Команда</a></li>
+          <li><a href="#history">Історія клубу</a></li>
+          <li><a href="#fanshop">Фаншоп</a></li>
+        </ul>
+        <a href="#tickets" class="btn btn--ghost">Квитки/Абонементи</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero__container">
+        <div class="hero_banner">
+          <h1 class="hero_title">Карпати — серце львівського футболу</h1>
+        </div>
+
+        <aside class="hero_sidebar">
+          <div class="standings-widget">
+            <h2 class="standings-widget__title">Турнірна таблиця</h2>
+
+            <table class="standings">
+              <thead>
+                <tr>
+                  <th scope="col">№</th>
+                  <th scope="col">Клуб</th>
+                  <th scope="col" title="Ігри">І</th>
+                  <th scope="col" title="Очки">О</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>1</td>
+                  <td><img class="standings__logo" src="img/fc_polissya_logo.webp" alt="Полісся"></td>
+                  <td>16</td>
+                  <td>39</td>
+                </tr>
+                <tr>
+                  <td>2</td>
+                  <td><img class="standings__logo" src="img/fc_shakhtar_logo.webp" alt="Шахтар"></td>
+                  <td>15</td>
+                  <td>32</td>
+                </tr>
+                <tr>
+                  <td>3</td>
+                  <td><img class="standings__logo" src="img/fc_dynamo_logo.webp" alt="Динамо"></td>
+                  <td>15</td>
+                  <td>32</td>
+                </tr>
+                <tr>
+                  <td>4</td>
+                  <td><img class="standings__logo" src="img/logo.png" alt="Карпати"></td>
+                  <td>16</td>
+                  <td>30</td>
+                </tr>
+                <tr>
+                  <td>5</td>
+                  <td><img class="standings__logo" src="img/fc_lnz_logo.png" alt="ЛНЗ"></td>
+                  <td>15</td>
+                  <td>28</td>
+                </tr>
+              </tbody>
+            </table>
+
+            <a href="#" class="standings-widget__link">Переглянути усю турнірну таблицю &gt;</a>
+          </div>
+
+          <div class="match-widget">
+            <h3 class="match-widget__subtitle">Наступний матч</h3>
+            <p class="match-widget__info">Іспанія</p>
+
+            <div class="match-widget__teams">
+              <img class="match-widget__logo" src="img/logo.png" alt="Карпати">
+              <div class="match-widget__meta">
+                <span class="match-widget__tour">Товариська гра</span>
+                <time class="match-widget__time" datetime="2026-10-11T13:00">21.01.2027<br>17:00</time>
+              </div>
+              <img class="match-widget__logo" src="img/debreceni_fc.png" alt="Дебрецен">
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="news" id="news">
+      <div class="container">
+        <div class="section-header section-header--bar">
+          <h2 class="section-header__title">Новини</h2>
+          <a href="#" class="section-header__link">Всі новини &gt;</a>
+        </div>
+
+        <div class="news__grid">
+          <article class="news-card">
+            <div class="news-card__photo-wrap">
+              <img class="news-card__img" src="img/news1.webp" alt="">
+            </div>
+            <div class="news-card__body">
+              <h3 class="news-card__title">Ян Костенко – “Лев листопада та грудня”</h3>
+              <time class="news-card__date" datetime="2026-12-17">17 грудня 2026 р.</time>
+            </div>
+          </article>
+
+          <article class="news-card">
+            <div class="news-card__photo-wrap">
+              <img class="news-card__img" src="img/news2.webp" alt="">
+            </div>
+            <div class="news-card__body">
+              <h3 class="news-card__title">Карпати проведуть зимові збори в Іспанії та зіграють дев’ять спарингів</h3>
+              <time class="news-card__date" datetime="2026-12-17">17 грудня 2026 р.</time>
+            </div>
+          </article>
+
+          <article class="news-card">
+            <div class="news-card__photo-wrap">
+              <img class="news-card__img" src="img/news3.webp" alt="">
+            </div>
+            <div class="news-card__body">
+              <h3 class="news-card__title">“Карпати” зіграють проти “Епіцентра” в 1/4 фіналу кубку України</h3>
+              <time class="news-card__date" datetime="2026-12-15">15 грудня 2026 р.</time>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="team" id="team">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-header__title">Команда</h2>
+          <a href="#" class="section-header__link">Весь склад &gt;</a>
+        </div>
+
+        <div class="team__grid">
+          <article class="player-card">
+            <div class="player-card__photo-wrap">
+              <img class="player-card__photo" src="img/player-babohlo.jpg" alt="Владислав Бабогло">
+            </div>
+            <h3 class="player-card__name">Владислав Бабогло</h3>
+          </article>
+
+          <article class="player-card">
+            <div class="player-card__photo-wrap">
+              <img class="player-card__photo" src="img/player-chachua.jpg" alt="Амбросій Чачуа">
+            </div>
+            <h3 class="player-card__name">Амбросій Чачуа</h3>
+          </article>
+
+          <article class="player-card">
+            <div class="player-card__photo-wrap">
+              <img class="player-card__photo" src="img/player-rusyn.jpg" alt="Назарій Русин">
+            </div>
+            <h3 class="player-card__name">Назарій Русин</h3>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="history" id="history">
+      <div class="container">
+        <div class="section-header section-header--bar">
+          <h2 class="section-header__title">Історія клубу</h2>
+          <a href="#" class="section-header__link">Більше &gt;</a>
+        </div>
+
+        <div class="history__grid">
+          <div class="history__col">
+            <article class="history-card">
+              <img class="history-card__img" src="img/history-3.webp" alt="">
+              <h3 class="history-card__title">Виникнення ФК Карпати</h3>
+            </article>
+
+            <article class="history-card">
+              <img class="history-card__img" src="img/history-1.jpg" alt="">
+              <h3 class="history-card__title">Кубок Львову! Шлях до успіху</h3>
+            </article>
+          </div>
+
+          <article class="history-card">
+            <img class="history-card__img" src="img/history-2.jpeg" alt="">
+              <h3 class="history-card__title">Один із засновників Карпат Юрій Зубач</h3>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="fanshop" id="fanshop">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-header__title">Фаншоп</h2>
+          <a href="#" class="section-header__link">Магазин &gt;</a>
+        </div>
+
+        <div class="fanshop__grid">
+          <article class="product-card">
+            <img class="product-card__img" src="img/fanshop-1.jpg" alt="Футболка">
+            <h3 class="product-card__title">Футболка</h3>
+          </article>
+
+          <article class="product-card">
+            <img class="product-card__img" src="img/fanshop-2.jpg" alt="Шалик">
+            <h3 class="product-card__title">Шалик</h3>
+          </article>
+
+          <article class="product-card">
+            <img class="product-card__img" src="img/fanshop-3.jpg" alt="Шеврон">
+            <h3 class="product-card__title">Шеврон</h3>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="promo" id="tickets">
+      <div class="container promo__inner">
+        <h2 class="promo__title">Будь на стадіоні разом із Карпатами</h2>
+        <p class="promo__text"></p>
+        <a class="btn" href="#tickets">Придбати квиток</a>
+      </div>
+    </section>
+
+    <section class="hero-video" id="tickets">
+      <video class="hero-video__media"
+             src="video/karpaty-video.mp4"
+             poster="img/video-poster.jpg"
+             autoplay muted loop playsinline
+             aria-hidden="true"></video>
+
+      <div class="container hero-video__inner">
+        <h2 class="hero-video__title">Карпати — більше, ніж футбол</h2>
+        <p> Львівські традиції, футбольна атмосфера та підтримка вболівальників.</p>
+        <a class="btn" href="#tickets">Придбати абонемент</a>
+      </div>
+    </section>
+
+    <section class="order" id="order">
+      <div class="container">
+        <div class="section-header section-header--bar">
+          <h2 class="section-header__title">Квитки та абонементи</h2>
+        </div>
+
+        <div class="order__grid">
+
+          <div class="order__form-box">
+            <h3 class="order__subtitle">Купити квиток/абонемент</h3>
+
+            <form class="form" action="https://app.web3forms.com/dashboard/f/ВАШ_ID" method="post">
+              <input type="hidden" name="_subject" value="Заявка з сайту ФК Карпати">
+              <input type="text" name="_gotcha" tabindex="-1" autocomplete="off"
+                     style="position:absolute; left:-9999px" aria-hidden="true">
+
+              <fieldset class="form__group">
+                <legend class="form__legend">Ваші контакти</legend>
+
+                <label class="form__label" for="name">Ім'я</label>
+                <input class="form__field" type="text" id="name" name="name"
+                       placeholder="Введіть ім'я" required>
+
+                <label class="form__label" for="phone">Телефон</label>
+                <input class="form__field" type="tel" id="phone" name="phone"
+                       placeholder="+380 __ ___ __ __"
+                       pattern="\+?[0-9]{10,13}"
+                       title="Введіть номер у форматі +380971234567" required>
+
+                <label class="form__label" for="email">Пошта</label>
+                <input class="form__field" type="email" id="email" name="email">
+              </fieldset>
+
+              <fieldset class="form__group">
+
+                <label class="form__label" for="ticket">Тип квитка</label>
+                <select class="form__field" id="ticket" name="ticket">
+                  <option value="">Не має значення</option>
+                  <option value="sector-5">Сектор 5</option>
+                  <option value="sector-6">Сектор 6</option>
+                  <option value="sector-7">Сектор 7</option>
+                  <option value="sector-8">Сектор 8</option>
+                  <option value="sector-9">Сектор 9</option>
+                  <option value="sector-10">Сектор 10</option>
+                  <option value="sector-11">Сектор 11</option>
+                  <option value="sector-VIP">Сектор VIP</option>
+                  <option value="season">Абонемент на сезон</option>
+                </select>
+
+                <label class="form__label" for="date">Дата матчу</label>
+                <input class="form__field" type="date" id="date" name="date">
+
+                <label class="form__label" for="qty">Кількість квитків</label>
+                <input class="form__field" type="number" id="qty" name="qty"
+                       min="1" max="5" value="1">
+              </fieldset>
+
+              <fieldset class="form__group">
+                <legend class="form__legend">Як з вами зв'язатися</legend>
+
+                <div class="form__choice">
+                  <input type="radio" id="call" name="contact" value="call" checked>
+                  <label for="call">Подзвонити</label>
+                </div>
+                <div class="form__choice">
+                  <input type="radio" id="chat" name="contact" value="chat">
+                  <label for="chat">Написати</label>
+                </div>
+              </fieldset>
+
+              <label class="form__label" for="note">Коментар</label>
+              <textarea class="form__field" id="note" name="note" rows="4"
+                        minlength="10" maxlength="500"></textarea>
+
+              <div class="form__choice">
+                <input type="checkbox" id="agree" name="agree" required>
+                <label for="agree">Погоджуюсь на обробку персональних даних</label>
+              </div>
+
+              <button class="btn form__submit" type="submit">Купити</button>
+            </form>
+          </div>
+
+          <div class="order__table-box">
+            <h3 class="order__subtitle">Ціни на квитки</h3>
+
+            <div class="table-wrap">
+              <table class="price-table">
+                <caption>Ціни на домашні матчі, актуальні на сезон 2026/27</caption>
+                <thead>
+                  <tr>
+                    <th scope="col">Сектор</th>
+                    <th scope="col">Ціна</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">5, 10, 11</th>
+                    <td>300 ₴</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">6, 9</th>
+                    <td>350 ₴</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">7, 8</th>
+                    <td>400 ₴</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">VIP</th>
+                    <td>1500 ₴</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Звичайний абонемент</th>
+                    <td>3500 ₴</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">VIP - абонемент</th>
+                    <td>15000 ₴</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="pricing" id="pricing">
+      <div class="container">
+
+        <div class="pricing__grid">
+
+          <article class="plan">
+            <h3 class="plan__name">Стандартний квиток</h3>
+            <p class="plan__price">від 300 <span>₴</span></p>
+            <ul class="plan__list">
+              <li>Один домашній матч</li>
+              <li>Сектори 5–11</li>
+              <li>Електронний квиток на пошту</li>
+            </ul>
+            <a class="btn btn--ghost plan__btn" href="#order">Купити квиток</a>
+          </article>
+
+          <article class="plan plan--featured">
+            <span class="plan__badge">Найпопулярніший</span>
+            <h3 class="plan__name">Абонемент на сезон</h3>
+            <p class="plan__price">3500 <span>₴</span></p>
+            <ul class="plan__list">
+              <li>Усі домашні матчі сезону 2026/27</li>
+              <li>Постійне місце на секторі</li>
+              <li>Дешевше, ніж купувати квитки окремо</li>
+              <li>Пріоритет при купівлі на великі матчі</li>
+            </ul>
+            <a class="btn btn--accent plan__btn" href="#order">Оформити абонемент</a>
+          </article>
+
+          <article class="plan">
+            <h3 class="plan__name">VIP-абонемент</h3>
+            <p class="plan__price">15000 <span>₴</span></p>
+            <ul class="plan__list">
+              <li>Усі домашні матчі в VIP-секторі</li>
+              <li>Захист від негоди</li>
+              <li>Комфортні сидіння</li>
+              <li>Окремий фудкорт</li>
+            </ul>
+            <a class="btn btn--ghost plan__btn" href="#order">Оформити VIP-абонемент</a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="partners">
+      <div class="container">
+        <div class="partners__grid">
+          <img src="img/partner-medspace.jpeg" alt="MedSpace" class="partners__logo">
+          <img src="img/partner-80odshbr.webp" alt="80 ОДШБр" class="partners__logo">
+          <img src="img/partner-vbet.png" alt="Vbet" class="partners__logo">
+          <img src="img/partner-lvivske.png" alt="Львівське" class="partners__logo">
+          <img src="img/partner-nike.png" alt="Nike" class="partners__logo">
+          <img src="img/partner-history.png" alt="Локальна історія" class="partners__logo">
+          <img src="img/partner-biscotti.png" alt="Biscotti" class="partners__logo">
+          <img src="img/partner-podorozhnyk.png" alt="Подорожник" class="partners__logo">
+          <img src="img/partner-meest.webp" alt="Meest" class="partners__logo">
+          <img src="img/partner-lvivska-khvylia.png" alt="Львівська хвиля" class="partners__logo">
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__container">
+      <div class="footer__contacts">
+        <h2 class="footer__heading">КОНТАКТНА ІНФОРМАЦІЯ:</h2>
+        <address class="footer__address">
+          Львів, площа Адама Міцкевича, 8.<br>
+          Абонентська скринька: Львів-8, а/с 884.<br>
+          <a href="tel:+380961111963">+38 (098) 110 19 63</a><br>
+          <a href="mailto:office@fckarpaty.com.ua">office@fckarpaty.org.ua</a>
+        </address>
+        <p class="footer__copy">
+          Онлайн-медіа ВЕБСАЙТ "ФК Карпати Львів"<br>
+          Ідентифікатор R40-06078<br>
+        </p>
+      </div>
+
+      <div class="footer__socials">
+        <a href="#" class="social-link" aria-label="YouTube"><img src="img/social-youtube.png" alt=""></a>
+        <a href="#" class="social-link" aria-label="Instagram"><img src="img/social-instagram.svg" alt=""></a>
+        <a href="#" class="social-link" aria-label="Telegram"><img src="img/social-telegram.webp" alt=""></a>
+        <a href="#" class="social-link" aria-label="Viber"><img src="img/social-viber.webp" alt=""></a>
+        <a href="#" class="social-link" aria-label="TikTok"><img src="img/social-tiktok.svg" alt=""></a>
+        <a href="#" class="social-link" aria-label="Facebook"><img src="img/social-facebook.webp" alt=""></a>
+        <a href="#" class="social-link" aria-label="Twitter"><img src="img/social-twitter.png" alt=""></a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
